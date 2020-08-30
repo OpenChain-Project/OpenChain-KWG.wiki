@@ -69,3 +69,6 @@ $ git push -f origin develop
 ## Step 7. Create a Pull Request
 
 GitHub 사이트로 가서 Pull Request를 생성합니다. 이때 Upstream repository의 develop branch로 Create Pull Request하여 수정사항을 제출합니다. 
+
+<br><br>
+> 문의나 요청이 있을 경우 Issue를 생성하세요! : https://github.com/OpenChain-Project/OpenChain-KWG/issues/new
