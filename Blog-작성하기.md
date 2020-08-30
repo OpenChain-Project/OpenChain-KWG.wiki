@@ -57,6 +57,8 @@ index.md 파일은 Markdown 형태이며 상단의 헤더 영역과 본문 영�
 
 국문 페이지 내용 작성을 완료하였으면 다음 안내에 따라 이를 영문 페이지에도 반영하세요. : [영문 페이지 작성](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%98%81%EB%AC%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9E%91%EC%84%B1)
 
+(영문 페이지에 반영할 필요가 없는 내용일 경우, `영문 페이지 반영하기`는 스킵합니다.)
+
 ## 수정 사항 반영 요청하기
 
 추가 / 수정을 완료하면 Pull Request하여 반영을 요청합니다. OpenChain KWG 관리자가 Review후 Merge / Deploy합니다. 
