@@ -75,6 +75,10 @@ description: >
 
 [로컬에서 웹사이트 구동하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EB%A1%9C%EC%BB%AC%EC%97%90%EC%84%9C-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B5%AC%EB%8F%99%ED%95%98%EA%B8%B0)를 해보면 수정 사항이 정상적으로 동작하는지 확인할 수 있습니다. 
 
+## 영문 페이지 반영하기
+
+국문 페이지 내용 작성을 완료하였으면 다음 안내에 따라 이를 영문 페이지에도 반영하세요. : [영문 페이지 작성](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%98%81%EB%AC%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9E%91%EC%84%B1)
+
 ## 수정 사항 반영 요청하기
 
 추가 / 수정을 완료하면 Pull Request하여 반영을 요청합니다. OpenChain KWG 관리자가 Review후 Merge / Deploy합니다. 
