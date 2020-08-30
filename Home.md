@@ -20,3 +20,7 @@
 * [웹사이트 영문 페이지 작성](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%98%81%EB%AC%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9E%91%EC%84%B1)
 * [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0)
 
+### 관리자 기능
+
+* [Review와 Test 절차 및 방법](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Review%EC%99%80-Test-%EC%A0%88%EC%B0%A8-%EB%B0%8F-%EB%B0%A9%EB%B2%95)
+* [수정 사항 반영 및 Deployment](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EC%88%98%EC%A0%95-%EC%82%AC%ED%95%AD-%EB%B0%98%EC%98%81-%EB%B0%8F-Deployment)
