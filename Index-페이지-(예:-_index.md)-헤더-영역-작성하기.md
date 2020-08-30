@@ -27,4 +27,23 @@ description: >
 
 ## Index 페이지 헤더 영역 (Blog)
 
-블로그 작성 시 Index 페이지 헤더 영역은 일반 페이지의 경우 몇 개의 항목이 추가됩니다. 
+블로그 작성 시 Index 페이지 헤더 영역은 [일반 페이지의 경우](#index-페이지-헤더-영역-일반-문서)에서 몇 개의 항목이 추가됩니다. 
+
+```
+---
+date: 2020-08-29
+title: "The sample blog post"
+linkTitle: "Sample blog post"
+description: "The Docsy Hugo theme lets project maintainers and contributors focus on content, not on reinventing a website infrastructure from scratch"
+author: Riona MacNamara ([@rionam](https://twitter.com/bepsays))
+resources:
+- src: "**.{png,jpg}"
+  title: "Image #:counter"
+  params:
+    byline: "Photo: Riona MacNamara / CC-BY-CA"
+---
+```
+
+* author : 저자 정보이며, 블로그 상단에 **By Riona MacNamara (@rionam) **와 같은 형태로 표시됩니다. (예: [Sample blog post](https://openchain-project.github.io/OpenChain-KWG/blog/2020/08/29/the-sample-blog-post/)
+* 
+* 
