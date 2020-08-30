@@ -75,5 +75,9 @@ description: >
 
 [로컬에서 웹사이트 구동하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EB%A1%9C%EC%BB%AC%EC%97%90%EC%84%9C-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B5%AC%EB%8F%99%ED%95%98%EA%B8%B0)를 해보면 수정 사항이 정상적으로 동작하는지 확인할 수 있습니다. 
 
+## 수정 사항 반영 요청하기
 
+추가 / 수정을 완료하면 Pull Request하여 반영을 요청합니다. OpenChain KWG 관리자가 Review후 Merge / Deploy합니다. 
+
+Pull Request는 [Git Workflow](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow)를 참고하여 [Step 5](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow#step-5-commit) ~ [Step 7](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow#step-7-create-a-pull-request)을 수행하세요. 
 
