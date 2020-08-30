@@ -26,15 +26,17 @@ $ ls 1st-meeting
 _index.md  1575426596835.jpg  1575426599025.jpg
 ```
 
-## Subgroup 내용 수정
+## 특정 Subgroup 내용 수정
 
-여기의 [_index.md](https://raw.githubusercontent.com/OpenChain-Project/OpenChain-KWG/master/content/ko/meeting/6th/_index.md) 파일을 편집하면 OpenChain KWG 웹사이트의 [미팅 화면](https://openchain-project.github.io/OpenChain-KWG/meeting/6th/)을 수정할 수 있습니다. 
+각 subgroup 디렉토리 (예: conformance) 하위에는 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/subgroup/conformance/_index.md) 파일이 있습니다. 이를 편집하면 해당 subgroup의 [메인화면](https://openchain-project.github.io/OpenChain-KWG/subgroup/conformance/)을 수정할 수 있습니다. 
 
 마크다운 기본 문법을 사용하여 필요한 내용을 작성하세요. (참고: [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
 
-## 새로운 Meeting 추가
+## 특정 Subgroup 내 새로운 활동 (예: Meeting) 추가
 
-새로운 Meeting 내용을 추가하려면 먼저 기본 Meeting 디렉토리를 Copy하세요. 
+특정 Subgroup 하위에 새로운 활동을 추가하려면 Conformance 하위의 [1st-meeting](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/subgroup/conformance/1st-meeting)와 같이 디렉토리를 생성하고 그 안에 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/subgroup/conformance/1st-meeting/_index.md)를 추가하면 됩니다. 이를 쉽게 하기 위해서는 [/subgroup/conformance/1st-meeting](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/subgroup/conformance/1st-meeting) 디렉토리를 Copy하여 사용하세요. 
+
+## 
 
 ```
 ## /meeting 디렉토리로 이동
