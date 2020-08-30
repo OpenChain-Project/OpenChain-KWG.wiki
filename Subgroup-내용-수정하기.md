@@ -1,0 +1,88 @@
+OpenChain KWG 웹사이트 > 메뉴 > **Subgroup** 에는 Subgroup들의 활동 내용을 작성하여 공유합니다. 여기에 내용을 추가/수정하는 방법을 설명합니다. 
+
+## 소스 코드 다운로드
+
+다음 안내에 따라 로컬 PC에 OpenChain KWG 웹사이트의 소스 코드를 다운로드합니다. : [소스 코드 다운로드](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow#%EC%86%8C%EC%8A%A4-%EC%BD%94%EB%93%9C-%EB%8B%A4%EC%9A%B4-%EB%A1%9C%EB%93%9C)
+
+## Subgroup 코드 위치
+
+[subgroup](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/subgroup) 내용에 대한 코드는 다음 디렉토리에 위치합니다. 
+
+```
+$ cd content/ko/subgroup/
+$ ls
+_index.md  conformance  planning  tooling
+```
+
+* 각 서브 그룹의 디렉토리에 들어가보면 하나의 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/subgroup/conformance/_index.md) 파일이 기본적으로 있습니다.
+* Subgroup 미팅 등 활동이 있는 경우, 이에 대한 디렉토리(예: [1st-meeting](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/subgroup/conformance/1st-meeting))가 있는 것을 볼 수 있습니다. 
+* 이 디렉토리 하위에는 _index.md가 있고, 발표자료 파일, 사진 파일 등이 위치합니다. 
+
+```
+cd conformance/
+$ ls
+_index.md  1st-meeting
+$ ls 1st-meeting
+_index.md  1575426596835.jpg  1575426599025.jpg
+```
+
+## Subgroup 내용 수정
+
+여기의 [_index.md](https://raw.githubusercontent.com/OpenChain-Project/OpenChain-KWG/master/content/ko/meeting/6th/_index.md) 파일을 편집하면 OpenChain KWG 웹사이트의 [미팅 화면](https://openchain-project.github.io/OpenChain-KWG/meeting/6th/)을 수정할 수 있습니다. 
+
+마크다운 기본 문법을 사용하여 필요한 내용을 작성하세요. (참고: [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
+
+## 새로운 Meeting 추가
+
+새로운 Meeting 내용을 추가하려면 먼저 기본 Meeting 디렉토리를 Copy하세요. 
+
+```
+## /meeting 디렉토리로 이동
+$ cd ./content/ko/meeting
+## /6th 미팅 디렉토리를 Copy해서 /7th 디렉토리 생성
+$ cp -R ./6th ./7th
+```
+
+생성된 /7th 디렉토리 내 _index.md를 제외한 불필요한 이미지, 문서 파일은 삭제하세요. 
+
+```
+$ cd 7th
+$ rm *.png *.jpg *.pdf
+```
+
+_index.md 파일을 열어서 필요한 내용을 수정합니다. 먼저 header 영역의 주요 값을 다음과 같이 수정합니다. 
+
+```
+$ vi _index.md
+
+---
+title: "7th Meeting"
+linkTitle: "7th Meeting"
+weight: 7
+type: docs
+description: >
+ Online Meeting
+---
+```
+
+* title과 linkTitle은 7th Meeting이라고 수정합니다. (linkTitle은 화면 좌측 메뉴 영역에서 보여질 이름입니다.)
+* weight에 따라 화면 좌측메뉴 영역에 보여질 순서가 정해집니다. 
+* type은 docs로 유지합니다. 
+* description의 내용은 화면 중앙 상단 Title 영역 하단에 보여집니다. 
+
+이렇게 header 영역을 수정하고, 하단에는 미팅 내용을 작성합니다. 위의 [Meeting 내용 수정](#meeting-내용-수정) 부분을 참고하세요. 
+
+## 수정 사항 확인하기
+
+[로컬에서 웹사이트 구동하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EB%A1%9C%EC%BB%AC%EC%97%90%EC%84%9C-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B5%AC%EB%8F%99%ED%95%98%EA%B8%B0)를 해보면 수정 사항이 정상적으로 동작하는지 확인할 수 있습니다. 
+
+## 영문 페이지 반영하기
+
+국문 페이지 내용 작성을 완료하였으면 다음 안내에 따라 이를 영문 페이지에도 반영하세요. : [영문 페이지 작성](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%98%81%EB%AC%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9E%91%EC%84%B1)
+
+## 수정 사항 반영 요청하기
+
+추가 / 수정을 완료하면 Pull Request하여 반영을 요청합니다. OpenChain KWG 관리자가 Review후 Merge / Deploy합니다. 
+
+Pull Request는 [Git Workflow](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow)를 참고하여 [Step 5](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow#step-5-commit) ~ [Step 7](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow#step-7-create-a-pull-request)을 수행하세요. 
+
