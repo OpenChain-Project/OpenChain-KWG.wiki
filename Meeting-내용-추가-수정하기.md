@@ -1,0 +1,95 @@
+OpenChain KWG 웹사이트 > 메뉴 > **Meeting** 에는 정기 미팅 내용을 작성하여 공유합니다. 여기에 내용을 추가/수정하는 방법을 설명합니다. 
+
+## 소스 코드 다운로드
+
+다음 안내에 따라 로컬 PC에 OpenChain KWG 웹사이트의 소스 코드를 다운로드합니다. : [Git Workflow](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow)
+
+이 중 [Step 4](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow#step-4-%EA%B0%9C%EB%B0%9C%EC%9A%A9-branch-%EC%83%9D%EC%84%B1)까지 수행하면 됩니다. 
+
+## Meeting 코드 위치
+
+Meeting 내용에 대한 코드는 다음 디렉토리에 위치합니다. 
+
+```
+$ cd content/ko/meeting/
+$ ls
+_index.md  1st  2nd  3rd  4th  5th  6th  7th
+```
+
+각 미팅 차수 디렉토리에 들어가보면 하나의 _index.md 파일과 발표자료 파일(pdf), 사진파일 들이 있는 것을 볼 수 있습니다. 
+
+```
+$ cd 6th
+$ ls
+_index.md          OpenChain_KWG_6th_1.png  openchain-kakao_20200616.pdf   OpenChainKWG-6th-minutes.pdf
+OpenChain_6th.jpg  OpenChain_KWG_6th_2.png  OpenChainKWG_6th_20200616.pdf  SKT_opensource_20200616.pdf
+```
+
+## Meeting 내용 수정
+
+여기의 [_index.md](https://raw.githubusercontent.com/OpenChain-Project/OpenChain-KWG/master/content/ko/meeting/6th/_index.md) 파일을 편집하면 OpenChain KWG 웹사이트의 [미팅 화면](https://openchain-project.github.io/OpenChain-KWG/meeting/6th/)을 수정할 수 있습니다. 
+
+마크다운 기본 문법을 사용하여 필요한 내용을 작성하세요. 
+
+### 파일 첨부
+
+1. 먼저 첨부할 파일을 디렉토리(/content/ko/meeting/6th) 하위에 위치시키세요. 
+2. 그리고, _index.md 에서 아래와 같이 첨부파일 다운로드 링크를 추가하세요. 
+
+```
+* [OpenChainKWG_6th_20200616.pdf](OpenChainKWG_6th_20200616.pdf)
+```
+
+
+### 그림 보여주기
+
+1. 먼저 보여줄 파일을 그림 파일을 디렉토리(/content/ko/meeting/6th) 하위에 위치시키세요. 
+2. 그림은 마크다운 형태 혹은 html tag를 사용해서 보여줄 수 있습니다. 
+
+```
+## 하나의 그림 파일을 화면에 꽉 차게 보여주기
+![OpenChain_KWG_6th_2.png](OpenChain_KWG_6th_2.png)
+
+## 두개의 그림을 폭의 반씩 채워서 보여주기
+<div ><span class="image fit">
+  <img src="OpenChain_6th.jpg" width="45%">
+  <img src="OpenChain_KWG_6th_1.png" width="45%">
+</span></div>
+
+## 새로운 Meeting 추가
+
+새로운 Meeting 내용을 추가하려면 먼저 기본 Meeting 디렉토리를 Copy하세요. 
+
+```
+## /meeting 디렉토리로 이동
+$ cd ./content/ko/meeting
+## /6th 미팅 디렉토리를 Copy해서 /7th 디렉토리 생성
+$ cp -R ./6th ./7th
+```
+
+생성된 /7th 디렉토리 내 _index.md를 제외한 불필요한 이미지, 문서 파일은 삭제하세요. 
+
+```
+$ cd 7th
+$ rm *.png *.jpg *.pdf
+```
+
+_index.md 파일을 열어서 필요한 내용을 수정합니다. 먼저 header 영역의 주요 값을 다음과 같이 수정합니다. 
+
+```
+$ vi _index.md
+
+---
+title: "7th Meeting"
+linkTitle: "7th Meeting"
+weight: 7
+type: docs
+description: >
+ Online Meeting
+---
+```
+
+* title과 linkTitle은 7th Meeting이라고 수정합니다. (linkTitle은 화면 좌측 메뉴 영역에서 보여질 이름입니다.)
+* weight에 따라 화면 좌측메뉴 영역에 보여질 순서가 정해집니다. 
+* type은 docs로 유지합니다. 
+* description의 내용은 화면 중앙 상단 Title 영역 하단에 보여집니다. 
