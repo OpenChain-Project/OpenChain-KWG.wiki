@@ -63,7 +63,7 @@ _index.md 파일을 열어서 필요한 내용을 수정합니다. 먼저 header
 
 이렇게 header 영역을 수정하고, 하단에는 새로운 subgroup 내용을 작성합니다. 필요 시 아래 링크를 참고하여 파일 및 그림을 첨부합니다.
 
-* [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
+* [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0)
 
 ## 수정 사항 확인하기
 
