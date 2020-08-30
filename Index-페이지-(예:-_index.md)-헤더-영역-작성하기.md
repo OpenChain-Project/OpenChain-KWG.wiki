@@ -45,27 +45,5 @@ resources:
 ```
 
 * author : 저자 정보이며, 블로그 상단에 **By Riona MacNamara (@rionam) **와 같은 형태로 표시됩니다. (예: [Sample blog post](https://openchain-project.github.io/OpenChain-KWG/blog/2020/08/29/the-sample-blog-post/)
-* resource : 아래에서 설명합니다.
-
-### resources 를 이용하여 이미지에 출처 및 라이선스 표시하기
-
-Index 페이지 헤더 영역 내 **resources** 값을 다음과 같이 작성하고, 이미지 파일(png, jpg)을 Index 페이지 파일(예: _index.md)와 같은 위치의 디렉토리에 위치시키세요.
-
-```
-resources:
-- src: "**.{png,jpg}"
-  title: "Image #:counter"
-  params:
-    byline: "Photo: Riona MacNamara / CC-BY-CA"
-```
-
-그리고 Index 페이지 작성 중 이미지를 표시하고자 하는 부분에 다음과 같이 작성하세요. 
-
-```
-{{< imgproc sunset(이미지파일 이름) Fill "600x300" >}}
-Fetch and scale an image in the upcoming Hugo 0.43.
-{{< /imgproc >}}
-```
-
-사진 하단에 이미지에 다한 설명(예: Fetch and scale an image in the upcoming Hugo 0.43.)과 출처/라이선스 (예: Photo: Riona MacNamara / CC-BY-CA)가 이미지에 표시됩니다. (예: [Including images](https://openchain-project.github.io/OpenChain-KWG/blog/2020/08/29/the-sample-blog-post/#including-images))
+* resource : 블로그 본문에서 사용할 이미지 파일에 대한 정보를 작성합니다. 세부 내용은 [hugo의 Image Processing 기능을 사용하여 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0#hugo%EC%9D%98-image-processing-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0) 부분을 참고하세요. 
 
