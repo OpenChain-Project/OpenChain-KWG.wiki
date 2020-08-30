@@ -30,49 +30,40 @@ _index.md  1575426596835.jpg  1575426599025.jpg
 
 각 subgroup 디렉토리 (예: conformance) 하위에는 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/subgroup/conformance/_index.md) 파일이 있습니다. 이를 편집하면 해당 subgroup의 [메인화면](https://openchain-project.github.io/OpenChain-KWG/subgroup/conformance/)을 수정할 수 있습니다. 
 
-마크다운 기본 문법을 사용하여 필요한 내용을 작성하세요. (참고: [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
+아래의 내용과 마크다운 기본 문법을 사용하여 필요한 내용을 작성하세요. 
+
+* [Index 페이지 헤더 영역 작성/수정하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Index-%ED%8E%98%EC%9D%B4%EC%A7%80-(%EC%98%88:-_index.md)-%ED%97%A4%EB%8D%94-%EC%98%81%EC%97%AD-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+* [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
 
 ## 특정 Subgroup 내 새로운 활동 (예: Meeting) 추가
 
 특정 Subgroup 하위에 새로운 활동을 추가하려면 Conformance 하위의 [1st-meeting](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/subgroup/conformance/1st-meeting)와 같이 디렉토리를 생성하고 그 안에 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/subgroup/conformance/1st-meeting/_index.md)를 추가하면 됩니다. 이를 쉽게 하기 위해서는 [/subgroup/conformance/1st-meeting](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/subgroup/conformance/1st-meeting) 디렉토리를 Copy하여 사용하세요. 
 
-## 
+이때 먼저 Index 페이지 (예: [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/subgroup/conformance/1st-meeting/_index.md))를 상황에 맞게 수정하고, 필요한 파일 및 그림을 첨부하세요. 
+
+
+* [Index 페이지 헤더 영역 작성/수정하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Index-%ED%8E%98%EC%9D%B4%EC%A7%80-(%EC%98%88:-_index.md)-%ED%97%A4%EB%8D%94-%EC%98%81%EC%97%AD-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+* [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
+
+## 새로운 subgroup 생성하기
+
+/content/ko/subgroup에 새로운 subgroup 디렉토리를 추가하면 웹사이트에 subgroup이 생성됩니다. 쉽게 하기 위해 기존의 subgroup 중 하나의 subgroup을 Copy하세요.
 
 ```
-## /meeting 디렉토리로 이동
-$ cd ./content/ko/meeting
-## /6th 미팅 디렉토리를 Copy해서 /7th 디렉토리 생성
-$ cp -R ./6th ./7th
+$ cd ./content/ko/subgroup
+$ cp -R ./conformance /newsubgroup
 ```
 
-생성된 /7th 디렉토리 내 _index.md를 제외한 불필요한 이미지, 문서 파일은 삭제하세요. 
-
-```
-$ cd 7th
-$ rm *.png *.jpg *.pdf
-```
+생성된 /newsubgroup 디렉토리 내 _index.md를 제외한 불필요한 디렉토리, 이미지, 문서 파일은 삭제하세요. 
 
 _index.md 파일을 열어서 필요한 내용을 수정합니다. 먼저 header 영역의 주요 값을 다음과 같이 수정합니다. 
 
-```
-$ vi _index.md
 
----
-title: "7th Meeting"
-linkTitle: "7th Meeting"
-weight: 7
-type: docs
-description: >
- Online Meeting
----
-```
+* [Index 페이지 헤더 영역 작성/수정하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Index-%ED%8E%98%EC%9D%B4%EC%A7%80-(%EC%98%88:-_index.md)-%ED%97%A4%EB%8D%94-%EC%98%81%EC%97%AD-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
-* title과 linkTitle은 7th Meeting이라고 수정합니다. (linkTitle은 화면 좌측 메뉴 영역에서 보여질 이름입니다.)
-* weight에 따라 화면 좌측메뉴 영역에 보여질 순서가 정해집니다. 
-* type은 docs로 유지합니다. 
-* description의 내용은 화면 중앙 상단 Title 영역 하단에 보여집니다. 
+이렇게 header 영역을 수정하고, 하단에는 새로운 subgroup 내용을 작성합니다. 필요 시 아래 링크를 참고하여 파일 및 그림을 첨부합니다.
 
-이렇게 header 영역을 수정하고, 하단에는 미팅 내용을 작성합니다. 위의 [Meeting 내용 수정](#meeting-내용-수정) 부분을 참고하세요. 
+* [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
 
 ## 수정 사항 확인하기
 
