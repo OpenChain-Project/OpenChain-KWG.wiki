@@ -49,25 +49,9 @@ $ cd 7th
 $ rm *.png *.jpg *.pdf
 ```
 
-_index.md 파일을 열어서 필요한 내용을 수정합니다. 먼저 header 영역의 주요 값을 다음과 같이 수정합니다. 
+_index.md 파일을 열어서 필요한 내용을 수정합니다. 먼저 header 영역의 주요 값을 상황에 맞게 수정합니다. 다음 내용을 참고하세요
 
-```
-$ vi _index.md
-
----
-title: "7th Meeting"
-linkTitle: "7th Meeting"
-weight: 7
-type: docs
-description: >
- Online Meeting
----
-```
-
-* title과 linkTitle은 7th Meeting이라고 수정합니다. (linkTitle은 화면 좌측 메뉴 영역에서 보여질 이름입니다.)
-* weight에 따라 화면 좌측메뉴 영역에 보여질 순서가 정해집니다. 
-* type은 docs로 유지합니다. 
-* description의 내용은 화면 중앙 상단 Title 영역 하단에 보여집니다. 
+* [_index.md 파일 헤더 영역 수정하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Index-%ED%8E%98%EC%9D%B4%EC%A7%80-(%EC%98%88:-_index.md)-%ED%97%A4%EB%8D%94-%EC%98%81%EC%97%AD-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0) 
 
 이렇게 header 영역을 수정하고, 하단에는 미팅 내용을 작성합니다. 위의 [Meeting 내용 수정](#meeting-내용-수정) 부분을 참고하세요. 
 
