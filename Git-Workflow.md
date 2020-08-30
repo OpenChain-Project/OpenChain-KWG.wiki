@@ -74,8 +74,8 @@ GitHub 사이트로 가서 Pull Request를 생성합니다. 이때 Upstream repo
 
 # 소스 코드 다운 로드
 
-OpenChain KWG 웹사이트의 소스 코드는 위의 GitHub Workflow에서 [Step 1]부터 [Step 4]까지 수행하여 다운로드 하세요. 
+OpenChain KWG 웹사이트의 소스 코드는 위의 [GitHub Workflow](#git-workflow)에서 [Step 1](#step-1-fork)부터 [Step 4](#step-4-개발용-branch-생성)까지 수행하여 다운로드 하세요. 
 
 # 수정 사항 제출 (Pull Request)
 
-OpenChain KWG 웹사이트의 소스 코드 추가/수정한 이후에는 위의 GitHub Workflow의 [Step 5]부터 [Step 7]까지 수행하여 제출(Pull Request)하세요.
+OpenChain KWG 웹사이트의 소스 코드 추가/수정한 이후에는 위의 [GitHub Workflow](#git-workflow)의 [Step 5](#step-5-commit)부터 [Step 7](#step-7-create-a-pull-request)까지 수행하여 제출(Pull Request)하세요.
