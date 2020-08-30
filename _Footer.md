@@ -1,0 +1,1 @@
+> 문의나 요청이 있을 경우 Issue를 생성하세요! : https://github.com/OpenChain-Project/OpenChain-KWG/issues/new
