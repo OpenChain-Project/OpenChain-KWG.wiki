@@ -55,6 +55,8 @@ OpenChain_6th.jpg  OpenChain_KWG_6th_2.png  OpenChainKWG_6th_20200616.pdf  SKT_o
   <img src="OpenChain_6th.jpg" width="45%">
   <img src="OpenChain_KWG_6th_1.png" width="45%">
 </span></div>
+```
+
 
 ## 새로운 Meeting 추가
 
@@ -93,3 +95,5 @@ description: >
 * weight에 따라 화면 좌측메뉴 영역에 보여질 순서가 정해집니다. 
 * type은 docs로 유지합니다. 
 * description의 내용은 화면 중앙 상단 Title 영역 하단에 보여집니다. 
+
+이렇게 header 영역을 수정하고, 하단에는 미팅 내용을 작성합니다. 위의 [Meeting 내용 수정](#meeting-내용-수정) 부분을 참고하세요. 
