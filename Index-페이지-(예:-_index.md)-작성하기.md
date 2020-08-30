@@ -1,0 +1,22 @@
+OpenChain KWG 웹사이트 내 문서들은 Index 페이지(예: [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/meeting/1st/_index.md))에 의해 작성됩니다. 
+
+이러한 Index 페이지는 Markdown 형식이며, 파일 상단에는 다음과 같은 형식의 헤더 영역이 있습니다. 
+
+```
+title: "1st Meeting"
+linkTitle: "1st Meeting"
+date: 2019-11-04
+type: docs
+description: >
+  OpenChain Specification을 준수하고자 하는 기업 간 방법 논의 및 공유
+```
+
+각 항목의 내용은 다음과 같습니다. 
+
+* title : 문서의 제목이며, 웹사이트 화면 상단의 Title 영역에 표시됩니다. 
+* linkTitle : 메뉴 이름으며, 웹사이트 좌측의 메뉴바 영역에 표시됩니다. 
+* date : 
+* type : docs -> 이 부분은 수정하지 마세요. type은 docs로 되어 있어야 합니다. 
+* description: 페이지에 대한 설명이며 웹사이트 화면 상단의 Title 영역 바로 아래에 표시됩니다. 
+
+이상의 내용을 고려하여 Index 페이지(예: [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/meeting/1st/_index.md))를 작성/수정할때는 이 헤더 영역을 페이지 내용에 맞게 수정하시기 바랍니다. 
