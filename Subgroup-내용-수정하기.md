@@ -33,7 +33,7 @@ _index.md  1575426596835.jpg  1575426599025.jpg
 아래의 내용과 마크다운 기본 문법을 사용하여 필요한 내용을 작성하세요. 
 
 * [Index 페이지 헤더 영역 작성/수정하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Index-%ED%8E%98%EC%9D%B4%EC%A7%80-(%EC%98%88:-_index.md)-%ED%97%A4%EB%8D%94-%EC%98%81%EC%97%AD-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
-* [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
+* [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0)
 
 ## 특정 Subgroup 내 새로운 활동 (예: Meeting) 추가
 
