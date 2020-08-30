@@ -1,5 +1,7 @@
 OpenChain KWG 웹사이트 내 문서들은 Index 페이지(예: [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/meeting/1st/_index.md))에 의해 작성됩니다. 
 
+## Index 페이지 헤더 영역 (일반 문서)
+
 이러한 Index 페이지는 Markdown 형식이며, 파일 상단에는 다음과 같은 형식의 헤더 영역이 있습니다. 
 
 ```
@@ -22,3 +24,7 @@ description: >
 * description: 페이지에 대한 설명이며 웹사이트 화면 상단의 Title 영역 바로 아래에 표시됩니다. 
 
 이상의 내용을 고려하여 Index 페이지(예: [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/meeting/1st/_index.md))를 작성/수정할때는 이 헤더 영역을 페이지 내용에 맞게 수정하시기 바랍니다. 
+
+## Index 페이지 헤더 영역 (Blog)
+
+블로그 작성 시 Index 페이지 헤더 영역은 일반 페이지의 경우 몇 개의 항목이 추가됩니다. 
