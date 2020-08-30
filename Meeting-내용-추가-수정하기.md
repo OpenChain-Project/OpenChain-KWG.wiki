@@ -29,34 +29,7 @@ OpenChain_6th.jpg  OpenChain_KWG_6th_2.png  OpenChainKWG_6th_20200616.pdf  SKT_o
 
 여기의 [_index.md](https://raw.githubusercontent.com/OpenChain-Project/OpenChain-KWG/master/content/ko/meeting/6th/_index.md) 파일을 편집하면 OpenChain KWG 웹사이트의 [미팅 화면](https://openchain-project.github.io/OpenChain-KWG/meeting/6th/)을 수정할 수 있습니다. 
 
-마크다운 기본 문법을 사용하여 필요한 내용을 작성하세요. 
-
-### 파일 첨부
-
-1. 먼저 첨부할 파일을 디렉토리(/content/ko/meeting/6th) 하위에 위치시키세요. 
-2. 그리고, _index.md 에서 아래와 같이 첨부파일 다운로드 링크를 추가하세요. 
-
-```
-* [OpenChainKWG_6th_20200616.pdf](OpenChainKWG_6th_20200616.pdf)
-```
-
-
-### 그림 보여주기
-
-1. 먼저 보여줄 파일을 그림 파일을 디렉토리(/content/ko/meeting/6th) 하위에 위치시키세요. 
-2. 그림은 마크다운 형태 혹은 html tag를 사용해서 보여줄 수 있습니다. 
-
-```
-## 하나의 그림 파일을 화면에 꽉 차게 보여주기
-![OpenChain_KWG_6th_2.png](OpenChain_KWG_6th_2.png)
-
-## 두개의 그림을 폭의 반씩 채워서 보여주기
-<div ><span class="image fit">
-  <img src="OpenChain_6th.jpg" width="45%">
-  <img src="OpenChain_KWG_6th_1.png" width="45%">
-</span></div>
-```
-
+마크다운 기본 문법을 사용하여 필요한 내용을 작성하세요. (참고: [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0))
 
 ## 새로운 Meeting 추가
 
