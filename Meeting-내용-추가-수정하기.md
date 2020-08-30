@@ -97,3 +97,10 @@ description: >
 * description의 내용은 화면 중앙 상단 Title 영역 하단에 보여집니다. 
 
 이렇게 header 영역을 수정하고, 하단에는 미팅 내용을 작성합니다. 위의 [Meeting 내용 수정](#meeting-내용-수정) 부분을 참고하세요. 
+
+## 수정 사항 확인하기
+
+[로컬에서 웹사이트 구동하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EB%A1%9C%EC%BB%AC%EC%97%90%EC%84%9C-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B5%AC%EB%8F%99%ED%95%98%EA%B8%B0)를 해보면 수정 사항이 정상적으로 동작하는지 확인할 수 있습니다. 
+
+
+
