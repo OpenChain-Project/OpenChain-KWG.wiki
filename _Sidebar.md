@@ -19,4 +19,4 @@
 #### 관리자 기능
 
 * [Review와 Test 절차 및 방법](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Review%EC%99%80-Test-%EC%A0%88%EC%B0%A8-%EB%B0%8F-%EB%B0%A9%EB%B2%95)
-* [수정 사항 반영 및 Deployment](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EC%88%98%EC%A0%95-%EC%82%AC%ED%95%AD-%EB%B0%98%EC%98%81-%EB%B0%8F-Deployment)
+* [Merge & Deployment](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EC%88%98%EC%A0%95-%EC%82%AC%ED%95%AD-%EB%B0%98%EC%98%81-%EB%B0%8F-Deployment)
