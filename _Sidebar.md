@@ -12,7 +12,7 @@
 #### 공통
 
 * [Git Workflow](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Git-Workflow)
-* [Index 페이지 (예: _index.md) 헤더 영역 작성하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Index-%ED%8E%98%EC%9D%B4%EC%A7%80-(%EC%98%88:-_index.md)-%ED%97%A4%EB%8D%94-%EC%98%81%EC%97%AD-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+* [Index 헤더 영역 작성하기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/Index-%ED%8E%98%EC%9D%B4%EC%A7%80-(%EC%98%88:-_index.md)-%ED%97%A4%EB%8D%94-%EC%98%81%EC%97%AD-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 * [웹사이트 영문 페이지 작성](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%98%81%EB%AC%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9E%91%EC%84%B1)
 * [파일 첨부와 그림 보여주기](https://github.com/OpenChain-Project/OpenChain-KWG/wiki/%ED%8C%8C%EC%9D%BC-%EC%B2%A8%EB%B6%80%EC%99%80-%EA%B7%B8%EB%A6%BC-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0)
 
