@@ -1,3 +1,5 @@
+# Git Workflow
+
 OpenChain-KWG 웹사이트 개발을 위한 Git Workflow를 설명합니다. 
 
 ![git-workflow.png](https://raw.githubusercontent.com/OpenChain-Project/OpenChain-KWG/master/__document/image/git-workflow.png)
@@ -69,3 +71,11 @@ $ git push -f origin develop
 ## Step 7. Create a Pull Request
 
 GitHub 사이트로 가서 Pull Request를 생성합니다. 이때 Upstream repository의 develop branch로 Create Pull Request하여 수정사항을 제출합니다. 
+
+# 소스 코드 다운 로드
+
+OpenChain KWG 웹사이트의 소스 코드는 위의 GitHub Workflow에서 [Step 1]부터 [Step 4]까지 수행하여 다운로드 하세요. 
+
+# 수정 사항 제출 (Pull Request)
+
+OpenChain KWG 웹사이트의 소스 코드 추가/수정한 이후에는 위의 GitHub Workflow의 [Step 5]부터 [Step 7]까지 수행하여 제출(Pull Request)하세요.
