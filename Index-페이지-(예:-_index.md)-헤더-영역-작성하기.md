@@ -5,6 +5,7 @@ OpenChain KWG 웹사이트 내 문서들은 Index 페이지(예: [_index.md](htt
 ```
 title: "1st Meeting"
 linkTitle: "1st Meeting"
+weight: 1
 date: 2019-11-04
 type: docs
 description: >
@@ -15,6 +16,7 @@ description: >
 
 * title : 문서의 제목이며, 웹사이트 화면 상단의 Title 영역에 표시됩니다. 
 * linkTitle : 메뉴 이름으며, 웹사이트 좌측의 메뉴바 영역에 표시됩니다. (작성하지 않을 경우, title 값이 메뉴바에 표시됩니다.)
+* weight: weight 값에 따라 화면 좌측메뉴 영역에 보여질 순서가 정해집니다. 
 * date : 문서 작성일을 기재하세요. (Optional)
 * type : docs -> 이 부분은 수정하지 마세요. type은 docs로 되어 있어야 합니다. 
 * description: 페이지에 대한 설명이며 웹사이트 화면 상단의 Title 영역 바로 아래에 표시됩니다. 
