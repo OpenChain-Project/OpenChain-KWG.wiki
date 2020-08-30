@@ -1,4 +1,4 @@
-# Welcome to the OpenChain-KWG wiki!
+OpenChain KWG wiki에 오신 것을 환영합니다!!! 👍 
 
 ## OpenChain KWG 웹사이트
 
