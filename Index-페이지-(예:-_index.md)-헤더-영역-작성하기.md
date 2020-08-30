@@ -45,6 +45,7 @@ resources:
 ```
 
 * author : 저자 정보이며, 블로그 상단에 **By Riona MacNamara (@rionam) **와 같은 형태로 표시됩니다. (예: [Sample blog post](https://openchain-project.github.io/OpenChain-KWG/blog/2020/08/29/the-sample-blog-post/)
+* resource : 아래에서 설명합니다.
 
 ### resources 를 이용하여 이미지에 출처 및 라이선스 표시하기
 
