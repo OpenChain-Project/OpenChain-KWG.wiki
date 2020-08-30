@@ -61,9 +61,11 @@ resources:
 
 그리고 Index 페이지 작성 중 이미지를 표시하고자 하는 부분에 다음과 같이 작성하세요. 
 
+```
 {{< imgproc sunset(이미지파일 이름) Fill "600x300" >}}
 Fetch and scale an image in the upcoming Hugo 0.43.
 {{< /imgproc >}}
+```
 
 사진 하단에 이미지에 다한 설명(예: Fetch and scale an image in the upcoming Hugo 0.43.)과 출처/라이선스 (예: Photo: Riona MacNamara / CC-BY-CA)가 이미지에 표시됩니다. (예: [Including images](https://openchain-project.github.io/OpenChain-KWG/blog/2020/08/29/the-sample-blog-post/#including-images))
 
