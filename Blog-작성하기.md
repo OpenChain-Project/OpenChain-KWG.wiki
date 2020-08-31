@@ -14,7 +14,7 @@ $ ls
 _index.md  news tech
 ```
 
-여기에는 하나의 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/blog/_index.md) 파일과 두개의 디렉토리([news](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/news), [tech](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/tech)가 있습니다. 
+여기에는 하나의 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/blog/_index.md) 파일과 두개의 디렉토리([news](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/news), [tech](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/tech))가 있습니다. 
 
 ## Blog 작성하기
 
@@ -25,7 +25,7 @@ _index.md  news tech
 1. News : Open Source Trend / 소식, OpenChain 뉴스, OpenChain KWG 근황 등
 2. Tech : Open Source, Compliance, Tool 등 기술 블로그
 
-작성하고자 하는 영역 디렉토리 ([news](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/news), [tech](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/tech) 하위에 블로그를 작성하세요. 
+작성하고자 하는 영역 디렉토리 ([news](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/news), [tech](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/tech)) 하위에 블로그를 작성하세요. 
 
 ### 작성하기
 
