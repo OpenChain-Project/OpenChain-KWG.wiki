@@ -11,29 +11,18 @@ OpenChain KWG 웹사이트 > 메뉴 > **Blog** 에는 OpenChain 뉴스 및 Tech 
 ```
 $ cd content/ko/blog/
 $ ls
-_index.md  news tech
+_index.md  2020  2021  sample
 ```
 
-여기에는 하나의 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/blog/_index.md) 파일과 두개의 디렉토리([news](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/news), [tech](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/tech))가 있습니다. 
+여기에는 하나의 [_index.md](https://github.com/OpenChain-Project/OpenChain-KWG/blob/master/content/ko/blog/_index.md) 파일과 연도별 디렉토리가 있습니다. 
 
 ## Blog 작성하기
 
-### 영역 선택
-
-현재 blog는 두 영역으로 구성됩니다. 
-
-1. News : Open Source Trend / 소식, OpenChain 뉴스, OpenChain KWG 근황 등
-2. Tech : Open Source, Compliance, Tool 등 기술 블로그
-
-작성하고자 하는 영역 디렉토리 ([news](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/news), [tech](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/tech)) 하위에 블로그를 작성하세요. 
-
-### 작성하기
-
-작성하고자 하는 영역 디렉토리 (예: [news](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/news)) 하위에 작성할 블로그를 위한 디렉토리를 생성합니다. 쉽게하려면 [/sample-post](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/news/sample-post) 디렉토리를 Copy하세요. 
+작성일에 해당하는 연도 디렉토리 (예: [/2021](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/2021)) 하위에 작성할 블로그를 위한 디렉토리를 생성합니다. 쉽게하려면 [/sample-post](https://github.com/OpenChain-Project/OpenChain-KWG/tree/master/content/ko/blog/sample/sample-post) 디렉토리를 복사해서 사용하세요.
 
 ```
-$ cd blog/news/
-$ cp -R ./sample-post/ ./myblog01
+$ cd blog/2021/
+$ cp -R ./sample-post/ ./2021-01-15-title
 ```
 
 생성한 디렉토리 내에는 기본적으로 index.md 파일이 있어야 합니다. 그리고, 블로그 작성에 필요한 이미지 파일 등을 위치시킵니다. 
